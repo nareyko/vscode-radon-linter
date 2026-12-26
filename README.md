@@ -3,15 +3,11 @@
 
 ## Description
 
-This is a Visual Studio Code extension for linting Python code using the Radon library. Once installed, the extension automatically checks Python files for potential issues and displays them in the Problems tab. This helps developers identify and fix issues such as code complexity, maintainability, and other potential problems that could lead to bugs or make the code harder to read and maintain.
+A Visual Studio Code extension that checks Python code with the Radon library and shows the results in the Problems tab. It can check one file, all Python files in the workspace, or all workspace folders.
 
-The extension is capable of processing individual files, all Python files in the workspace, and all workspace folders, making it easy to analyze multiple Python files at once. This is particularly useful in larger projects where manually checking each file would be time-consuming.
+For each block of code you see its type (function, method or class), its name, the line where it starts and its cyclomatic complexity.
 
-The extension uses Radon to analyze Python code and produces output that includes the cyclomatic complexity of blocks of code, the type of the block (e.g., "function", "method", "class"), the name of the block, and the line number where the block starts. This detailed output helps developers understand the structure and complexity of their code at a glance.
-
-The extension uses a configuration setting to determine the Radon executable to use, and it has a debug mode that can be enabled to log the Radon runs. This makes the extension highly customizable and adaptable to different development environments and workflows.
-
-The extension is easy to use and integrates seamlessly with Visual Studio Code, making it a valuable tool for Python developers who want to ensure their code is clean, efficient, and follows best practices.
+You can set the path to the Radon executable and turn on a debug mode that logs Radon runs.
 
 ## Table of Contents
 
@@ -32,14 +28,11 @@ The extension is easy to use and integrates seamlessly with Visual Studio Code, 
 
 ## Features
 
-- Automatic linting of Python files using Radon
-- Display of potential issues in the Problems tab
-- Identification of code complexity, maintainability, and other potential problems
-- Ability to process individual files, all Python files in the workspace, and all workspace folders for linting multiple Python files at once
-- Detailed output that includes the cyclomatic complexity of blocks of code, the type of the block (e.g., "function", "method", "class"), the name of the block, and the line number where the block starts
-- Configuration setting to determine the Radon executable to use
-- Debug mode that can be enabled to log the Radon runs
-- Seamless integration with Visual Studio Code
+- Checks Python files automatically
+- Shows issues in the Problems tab
+- Checks one file, the workspace or all workspace folders
+- Setting for the path to Radon
+- Debug mode that logs Radon runs
 
 ## Example
 
